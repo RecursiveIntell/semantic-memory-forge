@@ -1,5 +1,9 @@
 # semantic-memory-forge
 
+> **Source snapshot** · [Active development and releases](https://github.com/RecursiveIntell/Libraries/tree/main/semantic-memory-forge) · [Report an issue](https://github.com/RecursiveIntell/Libraries/issues)
+>
+> Use the workspace for candidate-only audit search and verification contracts. Existing consumers can inspect the original source here.
+
 Forge verification truth: evidence bundles, export envelopes, execution
 context, causal estimation metadata, and refutation artifacts for the local
 AI systems stack.
